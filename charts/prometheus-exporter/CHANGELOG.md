@@ -1,3 +1,10 @@
+# [prometheus-exporter-v1.3.0](https://github.com/MakairaIO/helm-charts/compare/prometheus-exporter-v1.2.2...prometheus-exporter-v1.3.0) (2026-12-18)
+
+
+### Features
+
+* **prometheus-exporter:** make the ServiceMonitor sampleLimit configurable ([#77](https://github.com/MakairaIO/helm-charts/issues/77)) ([9f140f7](https://github.com/MakairaIO/helm-charts/commit/9f140f78d234962c030ffc60fa13f080d109a14f))
+
 # [prometheus-exporter-v1.2.2](https://github.com/MakairaIO/helm-charts/compare/prometheus-exporter-v1.2.1...prometheus-exporter-v1.2.2) (2023-11-15)
 
 
