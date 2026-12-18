@@ -5,6 +5,11 @@ metadata:
   labels:
     {{- include "prometheus-exporter.labels" . | nindent 4 }}
 spec:
+  {{- with (.Values.serviceMonitor).sampleLimit }}
+  # Prometheus rejects the whole scrape if it returns more samples than this,
+  # instead of ingesting an unbounded number of series pushed into the exporter.
+  sampleLimit: {{ . }}
+  {{- end }}
   endpoints:
     - port: metrics
       path: /metrics

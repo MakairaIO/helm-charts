@@ -32,6 +32,11 @@ securityContext: {}
   # runAsNonRoot: true
   # runAsUser: 1000
 
+serviceMonitor:
+  # Max samples per scrape (0 = unlimited). The exporter serves whatever was POSTed
+  # to it, so set this whenever the POST endpoint is reachable from outside.
+  sampleLimit: 0
+
 service:
   type: ClusterIP
   port: 80
